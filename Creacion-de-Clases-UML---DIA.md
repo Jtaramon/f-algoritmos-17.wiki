@@ -13,4 +13,14 @@ Dia está diseñado como un sustituto de la aplicación comercial Visio de Micro
 
 # Pasos para creacion de un diagrama de clases:
 ## Paso 1
-## Paso 1
+### Instalación del Programa DIA UML
+## Paso 2
+### Despues de Abrir el Programa seleccionamos creación de Clase UML.
+## Paso 3
+### Ingresar el Nombre de Clase
+## Paso 4
+### En la Pestaña de Atributos, hay una etiqueta que dice Nuevo, nos sirve para crear los atributos que tenga nuestra clase
+## Paso 5
+### Tienes que darle Nombre, Tipo, Valor y Visibilidad que significa que si es publico o Privado
+## Paso 6
+###  En la Pestaña Operaciones  igualmente creamos las que sean necesarias y le damos valor en el nombre, tipo, visibilidad.
